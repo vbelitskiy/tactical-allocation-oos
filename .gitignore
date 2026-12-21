@@ -1,0 +1,93 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+.python-version
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# --- Tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.virtual_documents/
+
+# --- Secrets / credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# --- Market data (licensed / large / re-derivable) ---
+# Norgate and other vendor data must not be redistributed via git.
+data/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.arrow
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.zarr/
+*.duckdb
+*.sqlite
+*.sqlite3
+*.db
+
+# Raw vendor dumps (CSV is allowed elsewhere, e.g. small fixtures in tests/)
+data_raw/
+cache/
+.cache/
+
+# --- Backtest engine caches / experiment tracking ---
+.vbt_cache/
+mlruns/
+wandb/
+lightning_logs/
+.joblib/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+Thumbs.db
+
+# --- Logs / temp ---
+*.log
+tmp/
+scratch/
+
+# --- Local working files, not published ---
+AGENTS.md
+TODO.md
